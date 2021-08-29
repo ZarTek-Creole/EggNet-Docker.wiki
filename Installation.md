@@ -1,2 +1,5 @@
-* A brain ....
-* et de la patience aussi !!!
+ # Prérequis
+ ## Commandes
+ ### Utilisation
+
+
