@@ -10,5 +10,11 @@ unzip -x EggNet-Docker.zip
 rm EggNet-Docker.zip
 ```
 
+# How to try it? | Comment l'essayer?
+```bash
+cd EggNet-Docker
+cp examples/develop/docker-compose.yml .
+docker-compose up -d
+```
 
-
+[Configuration](https://github.com/MalaGaM/EggNet-Docker/wiki/Configuration)
