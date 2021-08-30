@@ -17,4 +17,4 @@ cp examples/develop/docker-compose.yml .
 docker-compose up -d
 ```
 
-[Configuration](https://github.com/MalaGaM/EggNet-Docker/wiki/Configuration)
+# [Configuration](https://github.com/MalaGaM/EggNet-Docker/wiki/Configuration)
