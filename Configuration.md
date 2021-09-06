@@ -4,7 +4,7 @@ Copier le à la racine du projet et éditer le
 Ce fichier (.yml) est au format YAML (YAML Ain't Markup Language), il suit une logique propre à son format.
 Les espaces devant chaque texte de son contenu sont **importants**
 
-"services:" est un bloc comprenant chaque eggdrop souhaité
+"services" est un bloc comprenant chaque eggdrop souhaité
 ```
 services:
   eggnet-master:
